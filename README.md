@@ -1,7 +1,7 @@
 # AutoAlarm Project README
 
 > [!IMPORTANT]
-> **AutoAlarm has moved.** It is now developed in the TrueMark public monorepo, at
+> 🚚 **AutoAlarm has moved.** It is now developed in the TrueMark public monorepo, at
 > [truemark/public/autoalarm](https://github.com/truemark/public/tree/main/autoalarm).
 > Open new issues and pull requests there.
 
